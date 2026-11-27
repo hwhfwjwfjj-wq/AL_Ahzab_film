@@ -1,0 +1,111 @@
+{
+  "film": "غزوة الأحزاب - يوم الخندق",
+  "language": "العربية الفصحى",
+  "duration_seconds": 1800,
+  "resolution": "1920x1080",
+  "aspect_ratio": "16:9",
+  "frame_rate": 24,
+  "visual_style": "أنمي تاريخي ياباني سينمائي",
+  "format": "MP4",
+  "religious_rules": {
+    "prophet_depiction": false,
+    "prophet_voice": false,
+    "invented_historical_dialogue": false,
+    "respect_companions": true,
+    "verify_historical_sources": true
+  },
+  "quran_recitation": {
+    "enabled": true,
+    "reciter": "ياسر الدوسري",
+    "recording": "استخدام تسجيل أصلي موثوق ومتاح للاستخدام",
+    "show_surah_and_verse": true,
+    "verify_verses": true,
+    "no_audio_imitation": true
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "title": "اجتماع الأحزاب",
+      "duration_seconds": 180,
+      "description": "اجتماع القبائل وتحالفها ضد المسلمين.",
+      "quran": null,
+      "visuals": "اجتماعات القبائل وطرق الصحراء والاستعداد للتحرك.",
+      "narration": "تبدأ الأحداث بتشكل التحالفات التي اجتمعت لمواجهة المسلمين."
+    },
+    {
+      "id": 2,
+      "title": "وصول الخبر والاستعداد",
+      "duration_seconds": 240,
+      "description": "وصول أخبار تحرك الأحزاب إلى المدينة واستعداد المسلمين.",
+      "quran": null,
+      "visuals": "المدينة المنورة ومشاهد الاستعداد والتشاور.",
+      "narration": "بلغت أخبار الأحزاب المدينة، وبدأ المسلمون الاستعداد لمواجهة الخطر."
+    },
+    {
+      "id": 3,
+      "title": "حفر الخندق",
+      "duration_seconds": 300,
+      "description": "عمل المسلمين في حفر الخندق وما صاحب ذلك من مشقة.",
+      "quran": null,
+      "visuals": "حفر الخندق والعمل الجماعي في أجواء تاريخية.",
+      "narration": "عمل المسلمون في حفر الخندق، وبذلوا جهدهم في حماية المدينة."
+    },
+    {
+      "id": 4,
+      "title": "وصول الأحزاب والحصار",
+      "duration_seconds": 360,
+      "description": "وصول الأحزاب واشتداد الحصار.",
+      "quran": {
+        "surah": "الأحزاب",
+        "verses": "9-11",
+        "recitation": true,
+        "verify_text": true
+      },
+      "visuals": "مشاهد واسعة لقوات الأحزاب والخندق والمدينة.",
+      "narration": "جاءت المحنة شديدة، وبلغ الخوف بالناس مبلغًا عظيمًا."
+    },
+    {
+      "id": 5,
+      "title": "الثبات والفرج",
+      "duration_seconds": 420,
+      "description": "ثبات المؤمنين ثم إرسال الله الريح على الأحزاب.",
+      "quran": {
+        "surah": "الأحزاب",
+        "verses": "22-25",
+        "recitation": true,
+        "verify_text": true
+      },
+      "visuals": "مشاهد الثبات والريح التي فرقت الأحزاب، دون اختلاق تفاصيل غير ثابتة.",
+      "narration": "صدق المؤمنون ما عاهدوا الله عليه، وجاء نصر الله وفرجه."
+    },
+    {
+      "id": 6,
+      "title": "نهاية الغزوة والعبر",
+      "duration_seconds": 300,
+      "description": "انتهاء الحصار والدروس المستفادة من الغزوة.",
+      "quran": {
+        "surah": "الأحزاب",
+        "verses": "26-27",
+        "recitation": true,
+        "verify_text": true
+      },
+      "visuals": "انصراف الأحزاب وعودة الهدوء إلى المدينة.",
+      "narration": "انتهت الغزوة، وبقيت دروس الصبر والثبات والتوكل على الله."
+    }
+  ],
+  "audio": {
+    "narration_language": "العربية الفصحى",
+    "quran_reciter": "ياسر الدوسري",
+    "sound_effects": true,
+    "background_music": false,
+    "mixing": "فصل التلاوة القرآنية عن المؤثرات الصوتية"
+  },
+  "production": {
+    "historical_review": true,
+    "religious_review": true,
+    "scene_generation": true,
+    "video_assembly": true,
+    "final_format": "MP4",
+    "target_duration_minutes": 30
+  }
+}
