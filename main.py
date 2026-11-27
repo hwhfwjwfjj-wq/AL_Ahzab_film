@@ -1,8 +1,9 @@
+
 import json
 from pathlib import Path
 
-project = Path("Al-Ahzab-Film")
-project.mkdir(exist_ok=True)
+PROJECT_DIR = Path("Al-Ahzab-Film")
+PROJECT_DIR.mkdir(exist_ok=True)
 
 scenes = [
     {
@@ -25,10 +26,11 @@ scenes = [
     }
 ]
 
-output = project / "scenes.json"
-output.write_text(
+output_file = PROJECT_DIR / "scenes.json"
+
+output_file.write_text(
     json.dumps(scenes, ensure_ascii=False, indent=4),
     encoding="utf-8"
 )
 
-print("تم إنشاء ملف المشاهد بنجاح")
+print("تم تجهيز بيانات مشاهد فيلم الأحزاب بنجاح")
